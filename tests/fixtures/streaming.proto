@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+package streaming;
+
+service ChatService {
+    rpc SendMessage(stream ChatMessage) returns (stream ChatResponse) {}
+    rpc Subscribe(SubscribeRequest) returns (stream EventStream) {}
+}

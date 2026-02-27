@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package hipstershop;
+
+import "google/protobuf/empty.proto";
+
+service ProductCatalogService {
+    rpc ListProducts(google.protobuf.Empty) returns (ListProductsResponse) {}
+    rpc GetProduct(GetProductRequest) returns (Product) {}
+    rpc SearchProducts(SearchProductsRequest) returns (SearchProductsResponse) {}
+}
+
+service RecommendationService {
+    rpc ListRecommendations(ListRecommendationsRequest) returns (ListRecommendationsResponse) {}
+}
